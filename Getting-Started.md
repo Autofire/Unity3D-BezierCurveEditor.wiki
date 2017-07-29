@@ -42,6 +42,3 @@ With the Bezier Curves from this tool, individual points are stored using GameOb
 One of the main uses of selecting an individual point is to be able to use Unity's Transform handles on it, in order to constrain movement to an axis/plane.
 
 Note that points do *not* need to children of the curve; this is merely for convenience. It is entirely possible, however, to stick points onto other objects. While this is not too efficient (the length will have to be recalculated every time the curve is referenced by code), it could be useful.
-
-# On Undoing Changes
-Most of the time, all changes within this tool should be able to be undone/redone using Unity's `Edit -> Undo/Redo` (or equivalent keyboard shortcuts). However, undoing certain operations seems to throw exceptions...sometimes.
